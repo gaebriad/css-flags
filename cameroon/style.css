@@ -1,0 +1,38 @@
+.header {
+    text-align:center;
+}
+
+a {
+    display:block;
+    width:100%;
+    text-align:center;
+}
+.flag {
+  width:900px;
+  height:600px;
+  margin:auto;
+}
+
+.stripe {
+  height: 100%; 
+  width: 33%; 
+  float:left;
+}
+
+.red {
+    background:#ce1126;
+}
+
+.yellow {
+    background:#fcd116;
+}
+.green {
+    background:#007a5e;
+}
+.star {
+    width: 40%;
+    height: 20%;
+    margin: auto;
+    margin-top: 240px;
+    display: block;
+}
