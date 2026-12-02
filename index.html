@@ -74,6 +74,7 @@
         <p>
           <a href="mailto:bram.moreinis@schoolsofwestfield.org" class="btn btn-primary my-2">Email Instructor</a>
           <a href="https://sites.google.com/schoolsofwestfield.org/compsci/" class="btn btn-secondary my-2">View Class Website</a>
+          <a href="#" class="btn btn-primary my-2" onclick="addFlag();">Add New Flag</a>
         </p>
       </div>
     </div>
@@ -84,7 +85,7 @@
 
         <!-- Albania -->
 
-        <div class="col">
+        <div class="col"> 
           <div class="card shadow-sm">
             <svg id="albania" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Albania</text></svg>
             <div class="card-body">
@@ -125,16 +126,15 @@
                 <p class="card-text">Andorra</p>
                 <div class="d-flex justify-content-between align-items-center">
                   <div class="btn-group">
-                    <button onclick="window.location.href='Andorra';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                    <button onclick="window.location.href='andorra';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                   </div>
                   <small class="text-muted">Comment</small>
                 </div>
               </div>
             </div>
           </div>
-          
-          <!-- Angola -->
 
+          <!-- Angola -->
           <div class="col">
             <div class="card shadow-sm">
               <svg id="angola" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Angola</text></svg>
@@ -150,6 +150,23 @@
             </div>
           </div>
         
+        <!-- Antarctica -->
+        <div class="col">
+          <div class="card shadow-sm">
+            <svg id="antarctica" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false">
+              <text x="50%" y="50%" fill="#eceeef" dy=".3em">Antarctica</text></svg>
+            <div class="card-body">
+              <p class="card-text">Antarctica</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='antarctica';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
         <!-- Argentina -->
 
         <div class="col">
@@ -159,7 +176,7 @@
               <p class="card-text">Argentina</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='argentina';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='argentina';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -176,7 +193,7 @@
               <p class="card-text">Armenia</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='armenia';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='armenia';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -210,7 +227,7 @@
               <p class="card-text">Azerbaijan</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='azerbaijan';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='azerbaijan';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -244,7 +261,7 @@
               <p class="card-text">Barbados</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='barbados';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='barbados';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -260,7 +277,7 @@
               <p class="card-text">Belgium</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='belgium';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='belgium';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -277,7 +294,7 @@
               <p class="card-text">Benin</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='benin';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='benin';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -310,7 +327,7 @@
               <p class="card-text">Bolivia</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='bolivia';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='bolivia';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -326,7 +343,7 @@
               <p class="card-text">Botswana</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='botswana';" type="button" class="btn btn-sm btn-outline-secondary">View</button>          
+                  <button onclick="window.location.href='botswana';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>          
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -390,7 +407,7 @@
               <p class="card-text">Cambodia</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='cambodia';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='cambodia';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -406,7 +423,7 @@
               <p class="card-text">Cameroon</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='cameroon';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='cameroon';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -423,7 +440,7 @@
               <p class="card-text">Canada</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='canada';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='canada';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -439,7 +456,7 @@
               <p class="card-text">Chad</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='chad';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='chad';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -536,7 +553,23 @@
               <p class="card-text">Egypt</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='egypt';" type="button" class="btn btn-sm btn-outline-secondary">View</button>  
+                  <button onclick="window.location.href='egypt';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>  
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- El Salvador -->
+         <div class="col">
+          <div class="card shadow-sm">
+            <svg id="el-salvador" class="bd-placeholder-img card-img-top" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">El Salvador</text></svg>
+            <div class="card-body">
+              <p class="card-text">El Salvador</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='el-salvador';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -552,7 +585,7 @@
               <p class="card-text">Estonia</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='estonia';" type="button" class="btn btn-sm btn-outline-secondary">View</button>         
+                  <button onclick="window.location.href='estonia';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>         
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -560,7 +593,7 @@
           </div>
         </div>
 
-                 <!-- Gabon -->
+        <!-- Gabon -->
         <div class="col">
           <div class="card shadow-sm">
             <svg id="gabon" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Gabon</text></svg>
@@ -568,7 +601,7 @@
               <p class="card-text">Gabon</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='https://flags-of-the-world-b-web-dev-westfield-5.web-dev-westfield.repl.co/flags/gabon';" type="button" class="btn btn-sm btn-outline-secondary">View</button>         
+                  <button onclick="window.location.href='gabon';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>         
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -584,7 +617,7 @@
               <p class="card-text">Gambia</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='https://flags-of-the-world-b-web-dev-westfield-5.web-dev-westfield.repl.co/flags/gambia';" type="button" class="btn btn-sm btn-outline-secondary">View</button>         
+                  <button onclick="window.location.href='gambia';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>         
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -649,7 +682,7 @@
               <p class="card-text">Honduras</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='honduras';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='honduras';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -665,7 +698,7 @@
               <p class="card-text">Hungary</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='hungary';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='hungary';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -713,7 +746,7 @@
               <p class="card-text">Ireland</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='ireland';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='ireland';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -728,7 +761,7 @@
             <div class="card-body">
               <p class="card-text">Italy</p>
               <div class="d-flex justify-content-between align-items-center">
-                <div class="btn-group">
+                <div class="done btn-group">
                   <button onclick="window.location.href='italy';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
@@ -757,12 +790,29 @@
          <!-- Latvia -->
         <div class="col">
           <div class="card shadow-sm">
-            <svg id="latvia" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Latvia</text></svg>
+            <svg id="latvia" class="bd-placeholder-img card-img-top done"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Latvia</text></svg>
             <div class="card-body">
               <p class="card-text">Latvia</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='latvia';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='latvia';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+         <!-- Lesotho -->
+        <div class="col">
+          <div class="card shadow-sm">
+            <svg id="lesotho" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false">
+              <text x="50%" y="50%" fill="#eceeef" dy=".3em">Lesotho</text></svg>
+            <div class="card-body">
+              <p class="card-text">Lesotho</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='lesotho';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -818,6 +868,55 @@
           </div>
         </div>
 
+        <!-- Maryland --><div class="col">
+          <div class="card shadow-sm">
+            <svg id="maryland" class="bd-placeholder-img card-img-top" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Maryland</text></svg>
+            <div class="card-body">
+              <p class="card-text">Maryland</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='maryland';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Mauritania -->
+         
+        <div class="col">
+          <div class="card shadow-sm">
+            <svg id="mauritania" class="bd-placeholder-img card-img-top" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Mauritania</text></svg>
+            <div class="card-body">
+              <p class="card-text">Mauritania</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='mauritania';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mauritius -->
+        <div class="col">
+          <div class="card shadow-sm">
+            <svg id="mauritius" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false">
+              <text x="50%" y="50%" fill="#eceeef" dy=".3em">Mauritius</text></svg>
+            <div class="card-body">
+              <p class="card-text">Mauritius</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='mauritius';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
           
         <!-- Mexico -->
         <div class="col">
@@ -827,7 +926,7 @@
               <p class="card-text">Mexico</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='mexico';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='mexico';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -843,7 +942,7 @@
               <p class="card-text">Moldova</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='moldova';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='moldova';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -851,6 +950,21 @@
           </div>
         </div>
   
+        <!-- Mombasa --><div class="col">
+          <div class="card shadow-sm">
+            <svg id="mombasa" class="bd-placeholder-img card-img-top" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Mombasa</text></svg>
+            <div class="card-body">
+              <p class="card-text">Mombasa</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='mombasa';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- Monaco -->
         <div class="col">
           <div class="card shadow-sm">
@@ -907,7 +1021,23 @@
               <p class="card-text">Netherlands</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='netherlands';" type="button" class=btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='netherlands';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Niger -->
+        <div class="col">
+          <div class="card shadow-sm">
+            <svg id="niger" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">Niger</text></svg>
+            <div class="card-body">
+              <p class="card-text">Niger</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='niger';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -923,7 +1053,7 @@
               <p class="card-text">Nigeria</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='nigeria';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='nigeria';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -971,7 +1101,7 @@
               <p class="card-text">Peru</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='peru';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='peru';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -987,7 +1117,7 @@
               <p class="card-text">Poland</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='poland';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='poland';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -1003,7 +1133,7 @@
               <p class="card-text">Romania</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='romania';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='romania';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -1051,7 +1181,7 @@
               <p class="card-text">Sierra Leone</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='sierra-leone';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='sierra-leone';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -1091,6 +1221,38 @@
           </div>
         </div>
 
+      <!-- St. Vincent and the Grenadines --><div class="col">
+          <div class="card shadow-sm">
+            <svg id="vincent" class="bd-placeholder-img card-img-top" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><text x="50%" y="50%" fill="#eceeef" dy=".3em">St. Vincent and the Grenadines</text></svg>
+            <div class="card-body">
+              <p class="card-text">St. Vincent and the Grenadines</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='vincent';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+           <!-- Thailand -->
+        <div class="col">
+          <div class="card shadow-sm">
+            <svg id="thailand" class="bd-placeholder-img card-img-top"  xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false">
+              <text x="50%" y="50%" fill="#eceeef" dy=".3em">thailand</text></svg>
+            <div class="card-body">
+              <p class="card-text">Thailand</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button onclick="window.location.href='thailand';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
+                </div>
+                <small class="text-muted">Comment</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
          <!-- Ukraine -->
         <div class="col">
           <div class="card shadow-sm">
@@ -1099,7 +1261,7 @@
               <p class="card-text">Ukraine</p>
               <div class="d-flex justify-content-between align-items-center">
                 <div class="btn-group">
-                  <button onclick="window.location.href='ukraine';" type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                  <button onclick="window.location.href='ukraine';" type="button" class="done btn btn-sm btn-outline-secondary">View</button>
                 </div>
                 <small class="text-muted">Comment</small>
               </div>
@@ -1221,7 +1383,7 @@
 
 
     <script src="https://getbootstrap.com/docs/5.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-
+    <script src="script.js"></script>
       
 </body>
 </html>

@@ -1,0 +1,36 @@
+.header {
+    text-align:center;
+}
+
+a {
+    display:block;
+    width:100%;
+    text-align:center;
+}
+.flag {
+  width:670px;
+  height: 378px;px;
+  margin:auto;
+ 
+}
+
+.stripe {
+    width:100%;
+    height:33.333%;
+}
+
+
+
+.blue {
+    background:#0F47AF;
+}
+.white {
+    text-align:center;
+    background:	#ffffff;
+}
+.blue {
+    background: #0F47AF;
+}
+img {
+    width:125px;
+}
